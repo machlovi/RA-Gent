@@ -1,0 +1,1171 @@
+{
+  "repo_path": "/gpfs/data/denizlab/Users/machlm03/Summer2026/rag_agent/workspace/repos/MedSAM2",
+  "repo_name": "MedSAM2",
+  "tree": {},
+  "configs": [
+    {
+      "relative_path": "pyproject.toml",
+      "name": "pyproject.toml",
+      "stem": "pyproject",
+      "parent": ".",
+      "size_mb": 0.0
+    },
+    {
+      "relative_path": "sam2/configs/efficienttam_ti_512.yaml",
+      "name": "efficienttam_ti_512.yaml",
+      "stem": "efficienttam_ti_512",
+      "parent": "sam2/configs",
+      "size_mb": 0.004
+    },
+    {
+      "relative_path": "sam2/configs/sam2.1_hiera_tiny_finetune512.yaml",
+      "name": "sam2.1_hiera_tiny_finetune512.yaml",
+      "stem": "sam2.1_hiera_tiny_finetune512",
+      "parent": "sam2/configs",
+      "size_mb": 0.013
+    },
+    {
+      "relative_path": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "name": "efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "stem": "efficientmedsam_ti_512_FLARE_RECIST",
+      "parent": "sam2/configs",
+      "size_mb": 0.011
+    },
+    {
+      "relative_path": "sam2/configs/sam2.1_hiera_t512.yaml",
+      "name": "sam2.1_hiera_t512.yaml",
+      "stem": "sam2.1_hiera_t512",
+      "parent": "sam2/configs",
+      "size_mb": 0.004
+    },
+    {
+      "relative_path": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "name": "efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "stem": "efficientmedsam_s_512_FLARE_RECIST",
+      "parent": "sam2/configs",
+      "size_mb": 0.011
+    },
+    {
+      "relative_path": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "name": "sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "stem": "sam2.1_hiera_tiny512_FLARE_RECIST",
+      "parent": "sam2/configs",
+      "size_mb": 0.011
+    },
+    {
+      "relative_path": "efficient_track_anything/configs/efficienttam_ti_512x512.yaml",
+      "name": "efficienttam_ti_512x512.yaml",
+      "stem": "efficienttam_ti_512x512",
+      "parent": "efficient_track_anything/configs",
+      "size_mb": 0.004
+    },
+    {
+      "relative_path": "efficient_track_anything/configs/efficienttam_s_512x512.yaml",
+      "name": "efficienttam_s_512x512.yaml",
+      "stem": "efficienttam_s_512x512",
+      "parent": "efficient_track_anything/configs",
+      "size_mb": 0.004
+    }
+  ],
+  "checkpoints": [
+    {
+      "relative_path": "checkpoints/MedSAM2_latest.pt",
+      "name": "MedSAM2_latest.pt",
+      "stem": "MedSAM2_latest",
+      "parent": "checkpoints",
+      "size_mb": 148.811
+    },
+    {
+      "relative_path": "checkpoints/efficienttam_s_512x512.pt",
+      "name": "efficienttam_s_512x512.pt",
+      "stem": "efficienttam_s_512x512",
+      "parent": "checkpoints",
+      "size_mb": 130.061
+    },
+    {
+      "relative_path": "checkpoints/MedSAM2_US_Heart.pt",
+      "name": "MedSAM2_US_Heart.pt",
+      "stem": "MedSAM2_US_Heart",
+      "parent": "checkpoints",
+      "size_mb": 148.812
+    },
+    {
+      "relative_path": "checkpoints/MedSAM2_MRI_LiverLesion.pt",
+      "name": "MedSAM2_MRI_LiverLesion.pt",
+      "stem": "MedSAM2_MRI_LiverLesion",
+      "parent": "checkpoints",
+      "size_mb": 148.816
+    },
+    {
+      "relative_path": "checkpoints/MedSAM2_2411.pt",
+      "name": "MedSAM2_2411.pt",
+      "stem": "MedSAM2_2411",
+      "parent": "checkpoints",
+      "size_mb": 148.811
+    },
+    {
+      "relative_path": "checkpoints/efficienttam_ti_512x512.pt",
+      "name": "efficienttam_ti_512x512.pt",
+      "stem": "efficienttam_ti_512x512",
+      "parent": "checkpoints",
+      "size_mb": 68.302
+    },
+    {
+      "relative_path": "checkpoints/sam2.1_hiera_tiny.pt",
+      "name": "sam2.1_hiera_tiny.pt",
+      "stem": "sam2.1_hiera_tiny",
+      "parent": "checkpoints",
+      "size_mb": 148.781
+    },
+    {
+      "relative_path": "checkpoints/MedSAM2_CTLesion.pt",
+      "name": "MedSAM2_CTLesion.pt",
+      "stem": "MedSAM2_CTLesion",
+      "parent": "checkpoints",
+      "size_mb": 148.812
+    }
+  ],
+  "scripts": [
+    {
+      "relative_path": "medsam2_infer_CT_lesion_npz_recist.py",
+      "name": "medsam2_infer_CT_lesion_npz_recist.py",
+      "stem": "medsam2_infer_CT_lesion_npz_recist",
+      "parent": ".",
+      "size_mb": 0.016,
+      "category": "inference"
+    },
+    {
+      "relative_path": "setup.py",
+      "name": "setup.py",
+      "stem": "setup",
+      "parent": ".",
+      "size_mb": 0.005,
+      "category": "setup"
+    },
+    {
+      "relative_path": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "name": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "stem": "eff_medsam2_infer_CT_lesion_npz_recist",
+      "parent": ".",
+      "size_mb": 0.018,
+      "category": "inference"
+    },
+    {
+      "relative_path": "medsam2_infer_video.py",
+      "name": "medsam2_infer_video.py",
+      "stem": "medsam2_infer_video",
+      "parent": ".",
+      "size_mb": 0.023,
+      "category": "inference"
+    },
+    {
+      "relative_path": "medsam2_infer_3D_CT.py",
+      "name": "medsam2_infer_3D_CT.py",
+      "stem": "medsam2_infer_3D_CT",
+      "parent": ".",
+      "size_mb": 0.011,
+      "category": "inference"
+    },
+    {
+      "relative_path": "app.py",
+      "name": "app.py",
+      "stem": "app",
+      "parent": ".",
+      "size_mb": 0.043,
+      "category": "demo"
+    },
+    {
+      "relative_path": "sam2/build_sam.py",
+      "name": "build_sam.py",
+      "stem": "build_sam",
+      "parent": "sam2",
+      "size_mb": 0.007,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/sam2_video_predictor.py",
+      "name": "sam2_video_predictor.py",
+      "stem": "sam2_video_predictor",
+      "parent": "sam2",
+      "size_mb": 0.056,
+      "category": "inference"
+    },
+    {
+      "relative_path": "sam2/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "sam2",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/sam2_video_trainer.py",
+      "name": "sam2_video_trainer.py",
+      "stem": "sam2_video_trainer",
+      "parent": "sam2",
+      "size_mb": 0.022,
+      "category": "training"
+    },
+    {
+      "relative_path": "sam2/sam2_image_predictor.py",
+      "name": "sam2_image_predictor.py",
+      "stem": "sam2_image_predictor",
+      "parent": "sam2",
+      "size_mb": 0.019,
+      "category": "inference"
+    },
+    {
+      "relative_path": "sam2/sam2_video_predictor_npz.py",
+      "name": "sam2_video_predictor_npz.py",
+      "stem": "sam2_video_predictor_npz",
+      "parent": "sam2",
+      "size_mb": 0.056,
+      "category": "inference"
+    },
+    {
+      "relative_path": "sam2/utils/transforms.py",
+      "name": "transforms.py",
+      "stem": "transforms",
+      "parent": "sam2/utils",
+      "size_mb": 0.005,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/utils/amg.py",
+      "name": "amg.py",
+      "stem": "amg",
+      "parent": "sam2/utils",
+      "size_mb": 0.012,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/utils/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "sam2/utils",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/utils/misc.py",
+      "name": "misc.py",
+      "stem": "misc",
+      "parent": "sam2/utils",
+      "size_mb": 0.012,
+      "category": "utility"
+    },
+    {
+      "relative_path": "sam2/modeling/sam2_base.py",
+      "name": "sam2_base.py",
+      "stem": "sam2_base",
+      "parent": "sam2/modeling",
+      "size_mb": 0.045,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/modeling/position_encoding.py",
+      "name": "position_encoding.py",
+      "stem": "position_encoding",
+      "parent": "sam2/modeling",
+      "size_mb": 0.008,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/modeling/efficienttam_utils.py",
+      "name": "efficienttam_utils.py",
+      "stem": "efficienttam_utils",
+      "parent": "sam2/modeling",
+      "size_mb": 0.013,
+      "category": "utility"
+    },
+    {
+      "relative_path": "sam2/modeling/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "sam2/modeling",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/modeling/sam2_utils.py",
+      "name": "sam2_utils.py",
+      "stem": "sam2_utils",
+      "parent": "sam2/modeling",
+      "size_mb": 0.013,
+      "category": "utility"
+    },
+    {
+      "relative_path": "sam2/modeling/memory_encoder.py",
+      "name": "memory_encoder.py",
+      "stem": "memory_encoder",
+      "parent": "sam2/modeling",
+      "size_mb": 0.005,
+      "category": "model"
+    },
+    {
+      "relative_path": "sam2/modeling/efficienttam_base.py",
+      "name": "efficienttam_base.py",
+      "stem": "efficienttam_base",
+      "parent": "sam2/modeling",
+      "size_mb": 0.045,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/modeling/memory_attention.py",
+      "name": "memory_attention.py",
+      "stem": "memory_attention",
+      "parent": "sam2/modeling",
+      "size_mb": 0.005,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/modeling/sam/mask_decoder.py",
+      "name": "mask_decoder.py",
+      "stem": "mask_decoder",
+      "parent": "sam2/modeling/sam",
+      "size_mb": 0.012,
+      "category": "model"
+    },
+    {
+      "relative_path": "sam2/modeling/sam/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "sam2/modeling/sam",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/modeling/sam/prompt_encoder.py",
+      "name": "prompt_encoder.py",
+      "stem": "prompt_encoder",
+      "parent": "sam2/modeling/sam",
+      "size_mb": 0.007,
+      "category": "model"
+    },
+    {
+      "relative_path": "sam2/modeling/sam/transformer.py",
+      "name": "transformer.py",
+      "stem": "transformer",
+      "parent": "sam2/modeling/sam",
+      "size_mb": 0.012,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/modeling/backbones/image_encoder.py",
+      "name": "image_encoder.py",
+      "stem": "image_encoder",
+      "parent": "sam2/modeling/backbones",
+      "size_mb": 0.006,
+      "category": "model"
+    },
+    {
+      "relative_path": "sam2/modeling/backbones/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "sam2/modeling/backbones",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/modeling/backbones/utils.py",
+      "name": "utils.py",
+      "stem": "utils",
+      "parent": "sam2/modeling/backbones",
+      "size_mb": 0.004,
+      "category": "utility"
+    },
+    {
+      "relative_path": "sam2/modeling/backbones/hieradet.py",
+      "name": "hieradet.py",
+      "stem": "hieradet",
+      "parent": "sam2/modeling/backbones",
+      "size_mb": 0.01,
+      "category": "other"
+    },
+    {
+      "relative_path": "sam2/modeling/backbones/vitdet.py",
+      "name": "vitdet.py",
+      "stem": "vitdet",
+      "parent": "sam2/modeling/backbones",
+      "size_mb": 0.011,
+      "category": "other"
+    },
+    {
+      "relative_path": "examples/infer_CT_LUNA25.py",
+      "name": "infer_CT_LUNA25.py",
+      "stem": "infer_CT_LUNA25",
+      "parent": "examples",
+      "size_mb": 0.008,
+      "category": "inference"
+    },
+    {
+      "relative_path": "training/trainer.py",
+      "name": "trainer.py",
+      "stem": "trainer",
+      "parent": "training",
+      "size_mb": 0.04,
+      "category": "training"
+    },
+    {
+      "relative_path": "training/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "training",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/optimizer.py",
+      "name": "optimizer.py",
+      "stem": "optimizer",
+      "parent": "training",
+      "size_mb": 0.019,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/loss_fns.py",
+      "name": "loss_fns.py",
+      "stem": "loss_fns",
+      "parent": "training",
+      "size_mb": 0.012,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/train.py",
+      "name": "train.py",
+      "stem": "train",
+      "parent": "training",
+      "size_mb": 0.011,
+      "category": "training"
+    },
+    {
+      "relative_path": "training/dataset/vos_dataset.py",
+      "name": "vos_dataset.py",
+      "stem": "vos_dataset",
+      "parent": "training/dataset",
+      "size_mb": 0.006,
+      "category": "data"
+    },
+    {
+      "relative_path": "training/dataset/transforms.py",
+      "name": "transforms.py",
+      "stem": "transforms",
+      "parent": "training/dataset",
+      "size_mb": 0.022,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/dataset/vos_sampler.py",
+      "name": "vos_sampler.py",
+      "stem": "vos_sampler",
+      "parent": "training/dataset",
+      "size_mb": 0.003,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/dataset/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "training/dataset",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/dataset/utils.py",
+      "name": "utils.py",
+      "stem": "utils",
+      "parent": "training/dataset",
+      "size_mb": 0.004,
+      "category": "utility"
+    },
+    {
+      "relative_path": "training/dataset/vos_raw_dataset.py",
+      "name": "vos_raw_dataset.py",
+      "stem": "vos_raw_dataset",
+      "parent": "training/dataset",
+      "size_mb": 0.012,
+      "category": "data"
+    },
+    {
+      "relative_path": "training/dataset/sam2_datasets.py",
+      "name": "sam2_datasets.py",
+      "stem": "sam2_datasets",
+      "parent": "training/dataset",
+      "size_mb": 0.007,
+      "category": "data"
+    },
+    {
+      "relative_path": "training/dataset/vos_segment_loader.py",
+      "name": "vos_segment_loader.py",
+      "stem": "vos_segment_loader",
+      "parent": "training/dataset",
+      "size_mb": 0.011,
+      "category": "inference"
+    },
+    {
+      "relative_path": "training/utils/train_utils.py",
+      "name": "train_utils.py",
+      "stem": "train_utils",
+      "parent": "training/utils",
+      "size_mb": 0.008,
+      "category": "training"
+    },
+    {
+      "relative_path": "training/utils/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "training/utils",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/utils/checkpoint_utils.py",
+      "name": "checkpoint_utils.py",
+      "stem": "checkpoint_utils",
+      "parent": "training/utils",
+      "size_mb": 0.011,
+      "category": "utility"
+    },
+    {
+      "relative_path": "training/utils/data_utils.py",
+      "name": "data_utils.py",
+      "stem": "data_utils",
+      "parent": "training/utils",
+      "size_mb": 0.006,
+      "category": "utility"
+    },
+    {
+      "relative_path": "training/utils/distributed.py",
+      "name": "distributed.py",
+      "stem": "distributed",
+      "parent": "training/utils",
+      "size_mb": 0.018,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/utils/logger.py",
+      "name": "logger.py",
+      "stem": "logger",
+      "parent": "training/utils",
+      "size_mb": 0.007,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/model/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "training/model",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/model/sam2.py",
+      "name": "sam2.py",
+      "stem": "sam2",
+      "parent": "training/model",
+      "size_mb": 0.025,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/model/efficienttam.py",
+      "name": "efficienttam.py",
+      "stem": "efficienttam",
+      "parent": "training/model",
+      "size_mb": 0.026,
+      "category": "other"
+    },
+    {
+      "relative_path": "training/scripts/sav_frame_extraction_submitit.py",
+      "name": "sav_frame_extraction_submitit.py",
+      "stem": "sav_frame_extraction_submitit",
+      "parent": "training/scripts",
+      "size_mb": 0.005,
+      "category": "script"
+    },
+    {
+      "relative_path": "efficient_track_anything/build_efficienttam.py",
+      "name": "build_efficienttam.py",
+      "stem": "build_efficienttam",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.008,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/efficienttam_video_predictor.py",
+      "name": "efficienttam_video_predictor.py",
+      "stem": "efficienttam_video_predictor",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.056,
+      "category": "inference"
+    },
+    {
+      "relative_path": "efficient_track_anything/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/benchmark.py",
+      "name": "benchmark.py",
+      "stem": "benchmark",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.003,
+      "category": "evaluation"
+    },
+    {
+      "relative_path": "efficient_track_anything/efficienttam_image_predictor.py",
+      "name": "efficienttam_image_predictor.py",
+      "stem": "efficienttam_image_predictor",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.019,
+      "category": "inference"
+    },
+    {
+      "relative_path": "efficient_track_anything/efficienttam_video_predictor_npz.py",
+      "name": "efficienttam_video_predictor_npz.py",
+      "stem": "efficienttam_video_predictor_npz",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.056,
+      "category": "inference"
+    },
+    {
+      "relative_path": "efficient_track_anything/automatic_mask_generator.py",
+      "name": "automatic_mask_generator.py",
+      "stem": "automatic_mask_generator",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.018,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/utils/transforms.py",
+      "name": "transforms.py",
+      "stem": "transforms",
+      "parent": "efficient_track_anything/utils",
+      "size_mb": 0.005,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/utils/amg.py",
+      "name": "amg.py",
+      "stem": "amg",
+      "parent": "efficient_track_anything/utils",
+      "size_mb": 0.012,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/utils/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "efficient_track_anything/utils",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/utils/misc.py",
+      "name": "misc.py",
+      "stem": "misc",
+      "parent": "efficient_track_anything/utils",
+      "size_mb": 0.012,
+      "category": "utility"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/position_encoding.py",
+      "name": "position_encoding.py",
+      "stem": "position_encoding",
+      "parent": "efficient_track_anything/modeling",
+      "size_mb": 0.009,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/efficienttam_utils.py",
+      "name": "efficienttam_utils.py",
+      "stem": "efficienttam_utils",
+      "parent": "efficient_track_anything/modeling",
+      "size_mb": 0.013,
+      "category": "utility"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "efficient_track_anything/modeling",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/memory_encoder.py",
+      "name": "memory_encoder.py",
+      "stem": "memory_encoder",
+      "parent": "efficient_track_anything/modeling",
+      "size_mb": 0.005,
+      "category": "model"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/efficienttam_base.py",
+      "name": "efficienttam_base.py",
+      "stem": "efficienttam_base",
+      "parent": "efficient_track_anything/modeling",
+      "size_mb": 0.045,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/memory_attention.py",
+      "name": "memory_attention.py",
+      "stem": "memory_attention",
+      "parent": "efficient_track_anything/modeling",
+      "size_mb": 0.006,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/sam/mask_decoder.py",
+      "name": "mask_decoder.py",
+      "stem": "mask_decoder",
+      "parent": "efficient_track_anything/modeling/sam",
+      "size_mb": 0.012,
+      "category": "model"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/sam/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "efficient_track_anything/modeling/sam",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/sam/prompt_encoder.py",
+      "name": "prompt_encoder.py",
+      "stem": "prompt_encoder",
+      "parent": "efficient_track_anything/modeling/sam",
+      "size_mb": 0.007,
+      "category": "model"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/sam/transformer.py",
+      "name": "transformer.py",
+      "stem": "transformer",
+      "parent": "efficient_track_anything/modeling/sam",
+      "size_mb": 0.018,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/backbones/image_encoder.py",
+      "name": "image_encoder.py",
+      "stem": "image_encoder",
+      "parent": "efficient_track_anything/modeling/backbones",
+      "size_mb": 0.003,
+      "category": "model"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/backbones/__init__.py",
+      "name": "__init__.py",
+      "stem": "__init__",
+      "parent": "efficient_track_anything/modeling/backbones",
+      "size_mb": 0.0,
+      "category": "other"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/backbones/utils.py",
+      "name": "utils.py",
+      "stem": "utils",
+      "parent": "efficient_track_anything/modeling/backbones",
+      "size_mb": 0.004,
+      "category": "utility"
+    },
+    {
+      "relative_path": "efficient_track_anything/modeling/backbones/vitdet.py",
+      "name": "vitdet.py",
+      "stem": "vitdet",
+      "parent": "efficient_track_anything/modeling/backbones",
+      "size_mb": 0.01,
+      "category": "other"
+    }
+  ],
+  "data_files": [
+    {
+      "relative_path": "data/RECIST_train_npz/CT_Lesion_000002_03_01_035-047.npz",
+      "name": "CT_Lesion_000002_03_01_035-047.npz",
+      "stem": "CT_Lesion_000002_03_01_035-047",
+      "parent": "data/RECIST_train_npz",
+      "size_mb": 1.386
+    },
+    {
+      "relative_path": "data/RECIST_train_npz/CT_Lesion_000001_02_01_008-023.npz",
+      "name": "CT_Lesion_000001_02_01_008-023.npz",
+      "stem": "CT_Lesion_000001_02_01_008-023",
+      "parent": "data/RECIST_train_npz",
+      "size_mb": 1.268
+    },
+    {
+      "relative_path": "data/RECIST_train_npz/CT_Lesion_000009_03_01_036-048.npz",
+      "name": "CT_Lesion_000009_03_01_036-048.npz",
+      "stem": "CT_Lesion_000009_03_01_036-048",
+      "parent": "data/RECIST_train_npz",
+      "size_mb": 1.49
+    },
+    {
+      "relative_path": "data/RECIST_train_npz/CT_Lesion_000010_01_01_078-090.npz",
+      "name": "CT_Lesion_000010_01_01_078-090.npz",
+      "stem": "CT_Lesion_000010_01_01_078-090",
+      "parent": "data/RECIST_train_npz",
+      "size_mb": 1.399
+    },
+    {
+      "relative_path": "data/RECIST_train_npz/CT_Lesion_000015_01_01_103-115.npz",
+      "name": "CT_Lesion_000015_01_01_103-115.npz",
+      "stem": "CT_Lesion_000015_01_01_103-115",
+      "parent": "data/RECIST_train_npz",
+      "size_mb": 1.287
+    },
+    {
+      "relative_path": "data/RECIST_train_npz/CT_Lesion_000015_01_01_081-093.npz",
+      "name": "CT_Lesion_000015_01_01_081-093.npz",
+      "stem": "CT_Lesion_000015_01_01_081-093",
+      "parent": "data/RECIST_train_npz",
+      "size_mb": 1.321
+    },
+    {
+      "relative_path": "data/validation_public_npz/CT_Lesion_FLARE23Ts_0007.npz",
+      "name": "CT_Lesion_FLARE23Ts_0007.npz",
+      "stem": "CT_Lesion_FLARE23Ts_0007",
+      "parent": "data/validation_public_npz",
+      "size_mb": 9.139
+    }
+  ],
+  "docker_files": [],
+  "dependency_files": [
+    {
+      "relative_path": "setup.py",
+      "name": "setup.py",
+      "stem": "setup",
+      "parent": ".",
+      "size_mb": 0.005,
+      "category": "setup"
+    },
+    {
+      "relative_path": "pyproject.toml",
+      "name": "pyproject.toml",
+      "stem": "pyproject",
+      "parent": ".",
+      "size_mb": 0.0
+    }
+  ],
+  "shell_scripts": [
+    {
+      "relative_path": "single_node_train_medsam2.sh",
+      "name": "single_node_train_medsam2.sh",
+      "stem": "single_node_train_medsam2",
+      "parent": ".",
+      "size_mb": 0.001
+    },
+    {
+      "relative_path": "download.sh",
+      "name": "download.sh",
+      "stem": "download",
+      "parent": ".",
+      "size_mb": 0.002
+    },
+    {
+      "relative_path": "single_node_train_eff_medsam2_FLARE25.sh",
+      "name": "single_node_train_eff_medsam2_FLARE25.sh",
+      "stem": "single_node_train_eff_medsam2_FLARE25",
+      "parent": ".",
+      "size_mb": 0.001
+    },
+    {
+      "relative_path": "multi_node_train.sh",
+      "name": "multi_node_train.sh",
+      "stem": "multi_node_train",
+      "parent": ".",
+      "size_mb": 0.001
+    }
+  ],
+  "notebooks": [
+    {
+      "relative_path": "notebooks/MedSAM2_Inference_Video.ipynb",
+      "name": "MedSAM2_Inference_Video.ipynb",
+      "stem": "MedSAM2_Inference_Video",
+      "parent": "notebooks",
+      "size_mb": 0.266
+    },
+    {
+      "relative_path": "notebooks/MedSAM2_inference_CT_Lesion.ipynb",
+      "name": "MedSAM2_inference_CT_Lesion.ipynb",
+      "stem": "MedSAM2_inference_CT_Lesion",
+      "parent": "notebooks",
+      "size_mb": 0.413
+    }
+  ],
+  "directories": [
+    "MedSAM2.egg-info",
+    "checkpoints",
+    "data",
+    "data/RECIST_train_npz",
+    "data/validation_public_npz",
+    "efficient_track_anything",
+    "efficient_track_anything/configs",
+    "efficient_track_anything/csrc",
+    "efficient_track_anything/modeling",
+    "efficient_track_anything/modeling/backbones",
+    "efficient_track_anything/modeling/sam",
+    "efficient_track_anything/utils",
+    "examples",
+    "notebooks",
+    "sam2",
+    "sam2/configs",
+    "sam2/csrc",
+    "sam2/modeling",
+    "sam2/modeling/backbones",
+    "sam2/modeling/sam",
+    "sam2/utils",
+    "training",
+    "training/assets",
+    "training/dataset",
+    "training/model",
+    "training/scripts",
+    "training/utils"
+  ],
+  "entry_points": [
+    {
+      "relative_path": "medsam2_infer_CT_lesion_npz_recist.py",
+      "name": "medsam2_infer_CT_lesion_npz_recist.py",
+      "stem": "medsam2_infer_CT_lesion_npz_recist",
+      "parent": ".",
+      "size_mb": 0.016,
+      "category": "inference"
+    },
+    {
+      "relative_path": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "name": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "stem": "eff_medsam2_infer_CT_lesion_npz_recist",
+      "parent": ".",
+      "size_mb": 0.018,
+      "category": "inference"
+    },
+    {
+      "relative_path": "medsam2_infer_video.py",
+      "name": "medsam2_infer_video.py",
+      "stem": "medsam2_infer_video",
+      "parent": ".",
+      "size_mb": 0.023,
+      "category": "inference"
+    },
+    {
+      "relative_path": "medsam2_infer_3D_CT.py",
+      "name": "medsam2_infer_3D_CT.py",
+      "stem": "medsam2_infer_3D_CT",
+      "parent": ".",
+      "size_mb": 0.011,
+      "category": "inference"
+    },
+    {
+      "relative_path": "app.py",
+      "name": "app.py",
+      "stem": "app",
+      "parent": ".",
+      "size_mb": 0.043,
+      "category": "demo"
+    },
+    {
+      "relative_path": "sam2/sam2_video_predictor.py",
+      "name": "sam2_video_predictor.py",
+      "stem": "sam2_video_predictor",
+      "parent": "sam2",
+      "size_mb": 0.056,
+      "category": "inference"
+    },
+    {
+      "relative_path": "sam2/sam2_image_predictor.py",
+      "name": "sam2_image_predictor.py",
+      "stem": "sam2_image_predictor",
+      "parent": "sam2",
+      "size_mb": 0.019,
+      "category": "inference"
+    },
+    {
+      "relative_path": "sam2/sam2_video_predictor_npz.py",
+      "name": "sam2_video_predictor_npz.py",
+      "stem": "sam2_video_predictor_npz",
+      "parent": "sam2",
+      "size_mb": 0.056,
+      "category": "inference"
+    },
+    {
+      "relative_path": "examples/infer_CT_LUNA25.py",
+      "name": "infer_CT_LUNA25.py",
+      "stem": "infer_CT_LUNA25",
+      "parent": "examples",
+      "size_mb": 0.008,
+      "category": "inference"
+    },
+    {
+      "relative_path": "training/dataset/vos_segment_loader.py",
+      "name": "vos_segment_loader.py",
+      "stem": "vos_segment_loader",
+      "parent": "training/dataset",
+      "size_mb": 0.011,
+      "category": "inference"
+    },
+    {
+      "relative_path": "efficient_track_anything/efficienttam_video_predictor.py",
+      "name": "efficienttam_video_predictor.py",
+      "stem": "efficienttam_video_predictor",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.056,
+      "category": "inference"
+    },
+    {
+      "relative_path": "efficient_track_anything/efficienttam_image_predictor.py",
+      "name": "efficienttam_image_predictor.py",
+      "stem": "efficienttam_image_predictor",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.019,
+      "category": "inference"
+    },
+    {
+      "relative_path": "efficient_track_anything/efficienttam_video_predictor_npz.py",
+      "name": "efficienttam_video_predictor_npz.py",
+      "stem": "efficienttam_video_predictor_npz",
+      "parent": "efficient_track_anything",
+      "size_mb": 0.056,
+      "category": "inference"
+    }
+  ],
+  "package_roots": [
+    "efficient_track_anything",
+    "efficient_track_anything/modeling",
+    "efficient_track_anything/modeling/backbones",
+    "efficient_track_anything/modeling/sam",
+    "efficient_track_anything/utils",
+    "sam2",
+    "sam2/modeling",
+    "sam2/modeling/backbones",
+    "sam2/modeling/sam",
+    "sam2/utils",
+    "training",
+    "training/dataset",
+    "training/model",
+    "training/utils"
+  ],
+  "config_references_in_scripts": {
+    "medsam2_infer_CT_lesion_npz_recist.py": [
+      "/sam2.1_hiera_t512.yaml"
+    ],
+    "eff_medsam2_infer_CT_lesion_npz_recist.py": [
+      "/efficienttam_s_512x512.yaml",
+      "/efficienttam_ti_512x512.yaml"
+    ],
+    "medsam2_infer_video.py": [
+      "configs/sam2.1_hiera_t512.yaml"
+    ],
+    "medsam2_infer_3D_CT.py": [
+      "configs/sam2.1_hiera_t512.yaml"
+    ],
+    "app.py": [
+      "*.yaml"
+    ],
+    "examples/infer_CT_LUNA25.py": [
+      "configs/sam2.1/sam2.1_hiera_t512.yaml"
+    ]
+  },
+  "checkpoint_references_in_scripts": {
+    "medsam2_infer_CT_lesion_npz_recist.py": [
+      "medsam2_FLARE25_RECIST_baseline.pt"
+    ],
+    "eff_medsam2_infer_CT_lesion_npz_recist.py": [
+      "eff_medsam2_small_FLARE25_RECIST_baseline.pt",
+      "eff_medsam2_tiny_FLARE25_RECIST_baseline.pt"
+    ],
+    "medsam2_infer_video.py": [
+      "./checkpoints/MedSAM2_latest.pt"
+    ],
+    "medsam2_infer_3D_CT.py": [
+      "checkpoints/MedSAM2_latest.pt"
+    ],
+    "app.py": [
+      "*.pt",
+      "./checkpoints/*.pt",
+      "checkpoints/*.pt"
+    ],
+    "examples/infer_CT_LUNA25.py": [
+      "./hg_checkpoints/MedSAM2_CTLesion.pt"
+    ]
+  },
+  "path_resolution_map": {
+    "pyproject.toml": "pyproject.toml",
+    "pyproject": "pyproject.toml",
+    "efficienttam_ti_512.yaml": "sam2/configs/efficienttam_ti_512.yaml",
+    "efficienttam_ti_512": "sam2/configs/efficienttam_ti_512.yaml",
+    "sam2/configs/efficienttam_ti_512.yaml": "sam2/configs/efficienttam_ti_512.yaml",
+    "configs/efficienttam_ti_512.yaml": "sam2/configs/efficienttam_ti_512.yaml",
+    "sam2.1_hiera_tiny_finetune512.yaml": "sam2/configs/sam2.1_hiera_tiny_finetune512.yaml",
+    "sam2.1_hiera_tiny_finetune512": "sam2/configs/sam2.1_hiera_tiny_finetune512.yaml",
+    "sam2/configs/sam2.1_hiera_tiny_finetune512.yaml": "sam2/configs/sam2.1_hiera_tiny_finetune512.yaml",
+    "configs/sam2.1_hiera_tiny_finetune512.yaml": "sam2/configs/sam2.1_hiera_tiny_finetune512.yaml",
+    "efficientmedsam_ti_512_flare_recist.yaml": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+    "efficientmedsam_ti_512_flare_recist": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+    "sam2/configs/efficientmedsam_ti_512_flare_recist.yaml": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+    "configs/efficientmedsam_ti_512_flare_recist.yaml": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+    "sam2.1_hiera_t512.yaml": "sam2/configs/sam2.1_hiera_t512.yaml",
+    "sam2.1_hiera_t512": "sam2/configs/sam2.1_hiera_t512.yaml",
+    "sam2/configs/sam2.1_hiera_t512.yaml": "sam2/configs/sam2.1_hiera_t512.yaml",
+    "configs/sam2.1_hiera_t512.yaml": "sam2/configs/sam2.1_hiera_t512.yaml",
+    "efficientmedsam_s_512_flare_recist.yaml": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+    "efficientmedsam_s_512_flare_recist": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+    "sam2/configs/efficientmedsam_s_512_flare_recist.yaml": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+    "configs/efficientmedsam_s_512_flare_recist.yaml": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+    "sam2.1_hiera_tiny512_flare_recist.yaml": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+    "sam2.1_hiera_tiny512_flare_recist": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+    "sam2/configs/sam2.1_hiera_tiny512_flare_recist.yaml": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+    "configs/sam2.1_hiera_tiny512_flare_recist.yaml": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+    "efficienttam_ti_512x512.yaml": "efficient_track_anything/configs/efficienttam_ti_512x512.yaml",
+    "efficienttam_ti_512x512": "checkpoints/efficienttam_ti_512x512.pt",
+    "efficient_track_anything/configs/efficienttam_ti_512x512.yaml": "efficient_track_anything/configs/efficienttam_ti_512x512.yaml",
+    "configs/efficienttam_ti_512x512.yaml": "efficient_track_anything/configs/efficienttam_ti_512x512.yaml",
+    "efficienttam_s_512x512.yaml": "efficient_track_anything/configs/efficienttam_s_512x512.yaml",
+    "efficienttam_s_512x512": "checkpoints/efficienttam_s_512x512.pt",
+    "efficient_track_anything/configs/efficienttam_s_512x512.yaml": "efficient_track_anything/configs/efficienttam_s_512x512.yaml",
+    "configs/efficienttam_s_512x512.yaml": "efficient_track_anything/configs/efficienttam_s_512x512.yaml",
+    "medsam2_latest.pt": "checkpoints/MedSAM2_latest.pt",
+    "medsam2_latest": "checkpoints/MedSAM2_latest.pt",
+    "efficienttam_s_512x512.pt": "checkpoints/efficienttam_s_512x512.pt",
+    "medsam2_us_heart.pt": "checkpoints/MedSAM2_US_Heart.pt",
+    "medsam2_us_heart": "checkpoints/MedSAM2_US_Heart.pt",
+    "medsam2_mri_liverlesion.pt": "checkpoints/MedSAM2_MRI_LiverLesion.pt",
+    "medsam2_mri_liverlesion": "checkpoints/MedSAM2_MRI_LiverLesion.pt",
+    "medsam2_2411.pt": "checkpoints/MedSAM2_2411.pt",
+    "medsam2_2411": "checkpoints/MedSAM2_2411.pt",
+    "efficienttam_ti_512x512.pt": "checkpoints/efficienttam_ti_512x512.pt",
+    "sam2.1_hiera_tiny.pt": "checkpoints/sam2.1_hiera_tiny.pt",
+    "sam2.1_hiera_tiny": "checkpoints/sam2.1_hiera_tiny.pt",
+    "medsam2_ctlesion.pt": "checkpoints/MedSAM2_CTLesion.pt",
+    "medsam2_ctlesion": "checkpoints/MedSAM2_CTLesion.pt"
+  },
+  "summary": {
+    "total_files_scanned": 127,
+    "total_directories": 27,
+    "total_configs": 9,
+    "total_checkpoints": 8,
+    "total_scripts": 82,
+    "total_notebooks": 2,
+    "total_shell_scripts": 4,
+    "total_data_files": 7,
+    "total_entry_points": 13,
+    "total_package_roots": 14,
+    "config_directories": [
+      ".",
+      "efficient_track_anything/configs",
+      "sam2/configs"
+    ],
+    "checkpoint_directories": [
+      "checkpoints"
+    ],
+    "has_setup_py": true,
+    "has_pyproject_toml": true,
+    "has_requirements_txt": false,
+    "has_dockerfile": false,
+    "has_download_sh": true
+  }
+}

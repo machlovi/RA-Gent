@@ -1,0 +1,655 @@
+{
+  "repo_name": "MedSAM2",
+  "repo_path": "/gpfs/data/denizlab/Users/machlm03/Summer2026/rag_agent/workspace/repos/MedSAM2",
+  "weights_dir": "/gpfs/data/denizlab/Users/machlm03/Summer2026/rag_agent/src/workspace/weights/MedSAM2",
+  "num_candidates": 155,
+  "url_candidates": [
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "url": "https://huggingface.co/datasets/FLARE-MedFM/FLARE-Task1-PancancerRECIST-to-3D",
+      "source_type": "huggingface",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Hugging Face links are allowed."
+    },
+    {
+      "source_file": "README.md",
+      "url": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_tiny.pt",
+      "source_type": "direct_weight_file",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Direct checkpoint file URL is allowed."
+    },
+    {
+      "source_file": "README.md",
+      "url": "https://huggingface.co/datasets/FLARE-MedFM/FLARE-Task1-PancancerRECIST-to-3D",
+      "source_type": "huggingface",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Hugging Face links are allowed."
+    },
+    {
+      "source_file": "README.md",
+      "url": "https://huggingface.co/datasets/FLARE-MedFM/FLARE-Task1-PancancerRECIST-to-3D/tree/main/validation_npz/validation_public_npz",
+      "source_type": "huggingface",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Hugging Face links are allowed."
+    },
+    {
+      "source_file": "README.md",
+      "url": "https://huggingface.co/datasets/wanglab/CT_DeepLesion-MedSAM2",
+      "source_type": "huggingface",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Hugging Face links are allowed."
+    },
+    {
+      "source_file": "README.md",
+      "url": "https://huggingface.co/datasets/wanglab/LLD-MMRI-MedSAM2",
+      "source_type": "huggingface",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Hugging Face links are allowed."
+    },
+    {
+      "source_file": "README.md",
+      "url": "https://huggingface.co/datasets/wanglab/LUNA25-MedSAM2",
+      "source_type": "huggingface",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Hugging Face links are allowed."
+    },
+    {
+      "source_file": "README.md",
+      "url": "https://huggingface.co/datasets/wanglab/RVENet-MedSAM2",
+      "source_type": "huggingface",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Hugging Face links are allowed."
+    },
+    {
+      "source_file": "README.md",
+      "url": "https://huggingface.co/wanglab/MedSAM2",
+      "source_type": "huggingface",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Hugging Face links are allowed."
+    },
+    {
+      "source_file": "examples/infer_CT_LUNA25.py",
+      "url": "https://huggingface.co/datasets/wanglab/LUNA25-MedSAM2",
+      "source_type": "huggingface",
+      "reason": "URL appears near weight/checkpoint-related text.",
+      "auto_download_allowed": true,
+      "approval_reason": "Hugging Face links are allowed."
+    }
+  ],
+  "text_mentions": [
+    {
+      "source_file": "medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 18,
+      "text": "from huggingface_hub import hf_hub_download",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 27,
+      "text": "    '--checkpoint',",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 30,
+      "text": "    help='medsam2 recist baseline checkpoint',",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 90,
+      "text": "checkpoint = args.checkpoint",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 106,
+      "text": "# download ckpt from huggingface",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 107,
+      "text": "if checkpoint == 'medsam2_recist':",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 108,
+      "text": "    ckpt_path = hf_hub_download(",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 110,
+      "text": "        filename=\"medsam2_FLARE25_RECIST_baseline.pt\",",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 111,
+      "text": "        cache_dir=\"./checkpoints\"",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 6,
+      "text": "data: https://huggingface.co/datasets/FLARE-MedFM/FLARE-Task1-PancancerRECIST-to-3D",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 32,
+      "text": "from huggingface_hub import hf_hub_download",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 42,
+      "text": "    '--checkpoint',",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 111,
+      "text": "checkpoint = args.checkpoint",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 127,
+      "text": "if checkpoint == 'small':",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 128,
+      "text": "    ckpt_path = hf_hub_download(",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 130,
+      "text": "        filename=\"eff_medsam2_small_FLARE25_RECIST_baseline.pt\",",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 131,
+      "text": "        cache_dir=\"./checkpoints\"",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 136,
+      "text": "    ckpt_path = hf_hub_download(",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 138,
+      "text": "        filename=\"eff_medsam2_tiny_FLARE25_RECIST_baseline.pt\",",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "line": 139,
+      "text": "        cache_dir=\"./checkpoints\"",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_3D_CT.py",
+      "line": 28,
+      "text": "    '--checkpoint',",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_3D_CT.py",
+      "line": 30,
+      "text": "    default=\"checkpoints/MedSAM2_latest.pt\",",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_3D_CT.py",
+      "line": 31,
+      "text": "    help='checkpoint path',",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_3D_CT.py",
+      "line": 68,
+      "text": "checkpoint = args.checkpoint",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "medsam2_infer_3D_CT.py",
+      "line": 198,
+      "text": "predictor = build_sam2_video_predictor_npz(model_cfg, checkpoint)",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 15,
+      "text": "     <td><a href=\"https://huggingface.co/wanglab/MedSAM2\" target=\"_blank\"><img src=\"https://img.shields.io/badge/HuggingFace-Model-FFBF00?style=for-the-badge&logo=huggingface&logoColor=white\" alt=\"HuggingFace Model\"></a></td>",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 19,
+      "text": "     <td><a href=\"https://huggingface.co/datasets/wanglab/CT_DeepLesion-MedSAM2\" target=\"_blank\"><img src=\"https://img.shields.io/badge/Dataset-CT__DeepLesion-28A745?style=for-the-badge\" alt=\"CT_DeepLesion-MedSAM2\"></a></td>",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 20,
+      "text": "     <td><a href=\"https://huggingface.co/datasets/wanglab/LLD-MMRI-MedSAM2\" target=\"_blank\"><img src=\"https://img.shields.io/badge/Dataset-LLD--MMRI-FF6B6B?style=for-the-badge\" alt=\"LLD-MMRI-MedSAM2\"></a></td>",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 36,
+      "text": "- 20250705: Release Efficient MedSAM2 baseline for FLARE 2025 Pan-cancer segmentation challenge [RECIST-to-3D](https://huggingface.co/datasets/FLARE-MedFM/FLARE-Task1-PancancerRECIST-to-3D)",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 37,
+      "text": "- 20250423: Release lung lesion segmentation dataset [LUNA25-MedSAM2](https://huggingface.co/datasets/wanglab/LUNA25-MedSAM2) for [LUNA25](https://luna25.grand-challenge.org/)",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 42,
+      "text": "- Install [PyTorch](https://pytorch.org/get-started/locally/): `pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124` (Linux CUDA 12.4)",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 43,
+      "text": "- Download code `git clone https://github.com/bowang-lab/MedSAM2.git && cd MedSAM2` and run `pip install -e \".[dev]\"`",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 44,
+      "text": "- Download checkpoints: `bash download.sh`",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 56,
+      "text": "## Download annotated datasets",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 58,
+      "text": "- [CT_DeepLesion-MedSAM2](https://huggingface.co/datasets/wanglab/CT_DeepLesion-MedSAM2)",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 60,
+      "text": "- [LLD-MMRI-MedSAM2](https://huggingface.co/datasets/wanglab/LLD-MMRI-MedSAM2) ",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 62,
+      "text": "- [RVENet-MedSAM2](https://huggingface.co/datasets/wanglab/RVENet-MedSAM2)",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 100,
+      "text": "Use [FLARE25 pan-cancer CT dataset](https://huggingface.co/datasets/FLARE-MedFM/FLARE-Task1-PancancerRECIST-to-3D) as an example. ",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 101,
+      "text": "- Download [sam2.1_hiera_tiny.pt](https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_tiny.pt) to `checkpoints`",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 124,
+      "text": "- Train Efficient MedSAM2 on [FLARE25 pan-cancer CT dataset](https://huggingface.co/datasets/FLARE-MedFM/FLARE-Task1-PancancerRECIST-to-3D) for CPU-based inference",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "README.md",
+      "line": 130,
+      "text": "- Inference with RECIST marker on the FLARE25 pan-cancer [validation dataset](https://huggingface.co/datasets/FLARE-MedFM/FLARE-Task1-PancancerRECIST-to-3D/tree/main/validation_npz/validation_public_npz). ",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/sam2_video_predictor.py",
+      "line": 114,
+      "text": "    def from_pretrained(cls, model_id: str, **kwargs) -> \"SAM2VideoPredictor\":",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/sam2_video_predictor.py",
+      "line": 116,
+      "text": "        Load a pretrained model from the Hugging Face hub.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/sam2_image_predictor.py",
+      "line": 71,
+      "text": "    def from_pretrained(cls, model_id: str, **kwargs) -> \"SAM2ImagePredictor\":",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/sam2_image_predictor.py",
+      "line": 73,
+      "text": "        Load a pretrained model from the Hugging Face hub.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/sam2_video_predictor_npz.py",
+      "line": 118,
+      "text": "    def from_pretrained(cls, model_id: str, **kwargs) -> \"SAM2VideoPredictor\":",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/sam2_video_predictor_npz.py",
+      "line": 120,
+      "text": "        Load a pretrained model from the Hugging Face hub.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "line": 325,
+      "text": "  # initialize from a SAM 2 checkpoint",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "line": 326,
+      "text": "  checkpoint:",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "line": 327,
+      "text": "    save_dir: ${launcher.experiment_log_dir}/checkpoints",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "line": 328,
+      "text": "    save_freq: 10 # 0 only last checkpoint is saved.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "line": 331,
+      "text": "      _target_: training.utils.checkpoint_utils.load_state_dict_into_model",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "line": 337,
+      "text": "        _target_: training.utils.checkpoint_utils.load_checkpoint_and_apply_kernels",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "line": 338,
+      "text": "        checkpoint_path: /cluster/projects/bwanggroup/jma/data_medsam2/checkpoints/efficienttam_ti_512x512.pt # PATH to SAM 2.1 checkpoint",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "line": 326,
+      "text": "  # initialize from a SAM 2 checkpoint",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "line": 327,
+      "text": "  checkpoint:",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "line": 328,
+      "text": "    save_dir: ${launcher.experiment_log_dir}/checkpoints",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "line": 329,
+      "text": "    save_freq: 10 # 0 only last checkpoint is saved.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "line": 332,
+      "text": "      _target_: training.utils.checkpoint_utils.load_state_dict_into_model",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "line": 338,
+      "text": "        _target_: training.utils.checkpoint_utils.load_checkpoint_and_apply_kernels",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "line": 339,
+      "text": "        checkpoint_path: checkpoints/efficienttam_s_512x512.pt",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "line": 310,
+      "text": "  # initialize from a SAM 2 checkpoint",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "line": 311,
+      "text": "  checkpoint:",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "line": 312,
+      "text": "    save_dir: ${launcher.experiment_log_dir}/checkpoints",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "line": 313,
+      "text": "    save_freq: 10 # 0 only last checkpoint is saved.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "line": 316,
+      "text": "      _target_: training.utils.checkpoint_utils.load_state_dict_into_model",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "line": 322,
+      "text": "        _target_: training.utils.checkpoint_utils.load_checkpoint_and_apply_kernels",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "line": 323,
+      "text": "        checkpoint_path: checkpoints/sam2.1_hiera_tiny.pt # PATH to SAM 2.1 checkpoint",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/sam2_base.py",
+      "line": 186,
+      "text": "            # Compile the forward function (not the full module) to allow loading checkpoints.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/efficienttam_utils.py",
+      "line": 93,
+      "text": "    # adapted from https://github.com/huggingface/pytorch-image-models/blob/main/timm/layers/drop.py",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/sam2_utils.py",
+      "line": 93,
+      "text": "    # adapted from https://github.com/huggingface/pytorch-image-models/blob/main/timm/layers/drop.py",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/efficienttam_base.py",
+      "line": 189,
+      "text": "            # Compile the forward function (not the full module) to allow loading checkpoints.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/backbones/hieradet.py",
+      "line": 198,
+      "text": "        weights_path=None,",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/backbones/hieradet.py",
+      "line": 268,
+      "text": "        if weights_path is not None:",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/backbones/hieradet.py",
+      "line": 269,
+      "text": "            with g_pathmgr.open(weights_path, \"rb\") as f:",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/backbones/vitdet.py",
+      "line": 191,
+      "text": "        use_act_checkpoint=False,",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/backbones/vitdet.py",
+      "line": 195,
+      "text": "        weights_path=None,",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/backbones/vitdet.py",
+      "line": 218,
+      "text": "            use_act_checkpoint (bool): If True, use activation checkpointing.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "sam2/modeling/backbones/vitdet.py",
+      "line": 222,
+      "text": "            path (str or None): Path to the pretrained weights.",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    },
+    {
+      "source_file": "examples/infer_CT_LUNA25.py",
+      "line": 4,
+      "text": "Manually refined masks: https://huggingface.co/datasets/wanglab/LUNA25-MedSAM2",
+      "source_type": "text_mention",
+      "reason": "Line mentions weights/checkpoints."
+    }
+  ],
+  "download_attempted": false,
+  "downloads": [],
+  "downloaded_weight_files": [],
+  "ready": false,
+  "manual_review_required": []
+}

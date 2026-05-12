@@ -1,0 +1,110 @@
+{
+  "repo_name": "MedSAM2",
+  "created_utc": "2026-05-11T14:57:04.222424+00:00",
+  "last_updated_utc": "2026-05-11T15:00:21.747507+00:00",
+  "paths": {
+    "repo_path": "/gpfs/data/denizlab/Users/machlm03/Summer2026/rag_agent/workspace/repos/MedSAM2",
+    "env_path": "/gpfs/data/denizlab/Users/machlm03/Summer2026/rag_agent/workspace/envs/MedSAM2",
+    "python_bin": "/gpfs/data/denizlab/Users/machlm03/Summer2026/rag_agent/workspace/envs/MedSAM2/bin/python",
+    "pip_bin": "/gpfs/data/denizlab/Users/machlm03/Summer2026/rag_agent/workspace/envs/MedSAM2/bin/pip"
+  },
+  "discovered": {
+    "importable_modules": [
+      "efficient_track_anything",
+      "efficient_track_anything/modeling",
+      "efficient_track_anything/modeling/backbones",
+      "efficient_track_anything/modeling/sam",
+      "efficient_track_anything/utils",
+      "sam2",
+      "sam2/modeling",
+      "sam2/modeling/backbones",
+      "sam2/modeling/sam",
+      "sam2/utils",
+      "training",
+      "training/dataset",
+      "training/model",
+      "training/utils"
+    ],
+    "package_roots": [
+      "efficient_track_anything",
+      "efficient_track_anything/modeling",
+      "efficient_track_anything/modeling/backbones",
+      "efficient_track_anything/modeling/sam",
+      "efficient_track_anything/utils",
+      "sam2",
+      "sam2/modeling",
+      "sam2/modeling/backbones",
+      "sam2/modeling/sam",
+      "sam2/utils",
+      "training",
+      "training/dataset",
+      "training/model",
+      "training/utils"
+    ],
+    "entry_points": [
+      "medsam2_infer_CT_lesion_npz_recist.py",
+      "eff_medsam2_infer_CT_lesion_npz_recist.py",
+      "medsam2_infer_video.py",
+      "medsam2_infer_3D_CT.py",
+      "app.py",
+      "sam2/sam2_video_predictor.py",
+      "sam2/sam2_image_predictor.py",
+      "sam2/sam2_video_predictor_npz.py",
+      "examples/infer_CT_LUNA25.py",
+      "training/dataset/vos_segment_loader.py",
+      "efficient_track_anything/efficienttam_video_predictor.py",
+      "efficient_track_anything/efficienttam_image_predictor.py",
+      "efficient_track_anything/efficienttam_video_predictor_npz.py"
+    ],
+    "config_files": [
+      "pyproject.toml",
+      "sam2/configs/efficienttam_ti_512.yaml",
+      "sam2/configs/sam2.1_hiera_tiny_finetune512.yaml",
+      "sam2/configs/efficientmedsam_ti_512_FLARE_RECIST.yaml",
+      "sam2/configs/sam2.1_hiera_t512.yaml",
+      "sam2/configs/efficientmedsam_s_512_FLARE_RECIST.yaml",
+      "sam2/configs/sam2.1_hiera_tiny512_FLARE_RECIST.yaml",
+      "efficient_track_anything/configs/efficienttam_ti_512x512.yaml",
+      "efficient_track_anything/configs/efficienttam_s_512x512.yaml"
+    ],
+    "checkpoint_files": [],
+    "shell_scripts": [
+      "single_node_train_medsam2.sh",
+      "download.sh",
+      "single_node_train_eff_medsam2_FLARE25.sh",
+      "multi_node_train.sh"
+    ],
+    "has_requirements_txt": false,
+    "has_setup_py": true,
+    "has_pyproject_toml": true,
+    "has_download_sh": true,
+    "missing_resources": []
+  },
+  "completed": {
+    "inspect_repo_state": true,
+    "read_readme": true,
+    "build_repo_map": true,
+    "create_venv": true,
+    "upgrade_pip": true,
+    "install_editable": true,
+    "install_requirements": false,
+    "run_download_script": true,
+    "test_import_success": true,
+    "verify_resources": true
+  },
+  "import_results": {
+    "sam2": true
+  },
+  "resources": {
+    "checkpoints_verified": [],
+    "configs_verified": [],
+    "missing": [],
+    "last_verification_ready": true
+  },
+  "errors": [
+    {
+      "tool": "install_requirements",
+      "error": "unknown"
+    }
+  ]
+}
